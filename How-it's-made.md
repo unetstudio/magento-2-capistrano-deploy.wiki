@@ -1,4 +1,4 @@
-## How it's made?
+## How it's made
 
 ### Create a Ruby project
 
