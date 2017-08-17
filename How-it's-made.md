@@ -46,7 +46,7 @@ require 'capistrano/magento2/deploy'
 Finally, install gem added above:
 
 ```bash
-bundle install
+bundle install --path vendor/bundle
 ```
 
 ## Create Customize Task
