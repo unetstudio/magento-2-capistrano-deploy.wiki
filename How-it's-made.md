@@ -86,6 +86,13 @@ before 'deploy:check:linked_files', 'config:push'
 
 Then, create ```app/etc/env.production.php``` and ```pub/.htaccess.production``` inside deploy repository.
 
+## Composer Authorize
+
+```ruby
+set :magento_auth_public_key, 'MAGENTO_USERNAME'
+set :magento_auth_private_key, 'MAGENTO_PASSWORD'
+```
+
 ## Magento Setting
 
 ```ruby
@@ -107,13 +114,6 @@ set :file_permissions_users, ["SERVER_USER"]
 set :file_permissions_groups, ["SERVER_GROUP"]
 set :file_permissions_chmod_mode, "0777"
 before "deploy:updated", "deploy:set_permissions:acl"
-```
-
-## Composer Authorize
-
-```ruby
-set :magento_auth_public_key, 'MAGENTO_USERNAME'
-set :magento_auth_private_key, 'MAGENTO_PASSWORD'
 ```
 
 ## Add Custom Task
