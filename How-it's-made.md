@@ -19,7 +19,7 @@ end
 Then, capify a project:
 
 ```bash
-bundle install
+bundle install --path vendor/bundle
 bundle exec cap install
 ```
 
