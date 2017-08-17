@@ -68,6 +68,8 @@ end
 
 ## Add link files and link dirs
 
+Open ```config/deploy.rb```, then add codes below:
+
 ```ruby
 set :linked_files, [
  'app/etc/env.php',
